@@ -152,11 +152,11 @@ export function ContextFilesPicker() {
                   <TooltipContent className="max-w-[300px]">
                     {isSmartContextEnabled ? (
                       <p>
-                        With Smart Context, Dyad uses the most relevant files as
-                        context.
+                        With Smart Context, Bache uses the most relevant files
+                        as context.
                       </p>
                     ) : (
-                      <p>By default, Dyad uses your whole codebase.</p>
+                      <p>By default, Bache uses your whole codebase.</p>
                     )}
                   </TooltipContent>
                 </Tooltip>

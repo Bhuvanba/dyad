@@ -157,10 +157,10 @@ const createWindow = () => {
       path.join(__dirname, "../renderer/main_window/index.html"),
     );
   }
-  if (process.env.NODE_ENV === "development") {
-    // Open the DevTools.
-    mainWindow.webContents.openDevTools();
-  }
+  // if (process.env.NODE_ENV === "development") {
+  //   // Open the DevTools.
+  //   mainWindow.webContents.openDevTools();
+  // }
 };
 
 const gotTheLock = app.requestSingleInstanceLock();
